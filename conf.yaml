@@ -1,0 +1,37 @@
+server:
+  address: :80
+  #release or debug
+  model: debug
+
+db:
+  dialects: mysql
+  host: 192.168.3.162
+  port: 3306
+  db: hmiplc
+  username: hmiplc
+  password: hmiplc111111
+  # host: 127.0.0.1
+  # port: 3306
+  # db: hmi_plc_borrow_return
+  # username: root
+  # password: 12345
+  charset: utf8
+  #最大空閒數，數據庫連接的最大空閒時間，超過空閒時間，數據庫連接將被標記為不可用，然後被釋放，設為0表示無限制。
+  maxIdle: 10
+  #最大連接數
+  maxOpen: 100
+
+myLog:
+  path: ./log
+  name: sys
+  #控制台 console 文件file
+  model: console
+
+cache:
+  expire: 86400
+  clearup: 600
+
+ldap:
+  groupDN: cn=users,dc=dev,dc=weintek,dc=com
+  ldapURL: ldaps://192.168.1.250:636
+  ldapSkipVerify: true
